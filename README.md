@@ -44,3 +44,7 @@ plugin directory and configure service commands for your installation.
 ## License
 
 Licensed under the GNU General Public License v3.0 or later (`GPL-3.0-or-later`). See [LICENSE](LICENSE).
+
+## Upstream references
+
+- [HomeWizard Local API documentation (v1 and v2)](https://api-documentation.homewizard.com/)

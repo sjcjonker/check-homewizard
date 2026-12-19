@@ -113,7 +113,7 @@ def read_config(path, pairing=False):
     if config['kind'] == 'water' and config['api'] != 1:
         raise CheckError('Watermeter currently requires API v1')
     config.setdefault('timezone', 'Europe/Amsterdam')
-    config.setdefault('state_dir', '/run/nagios/homewizard')
+    config.setdefault('state_dir', '/run/nagios4/homewizard')
     ZoneInfo(config['timezone'])
     return config
 
